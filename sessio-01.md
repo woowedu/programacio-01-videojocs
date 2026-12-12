@@ -10,11 +10,12 @@ Al final de la sessió podràs jugar-hi i ensenyar-lo a casa.
 
 ## Pas 1 · Coneix l'editor @showdialog
 
-L'editor té tres zones:
+L'editor té quatre zones:
 
-- 🎮 **Esquerra**: la consola on proves el joc.
+- 📖 **Esquerra**: aquestes instruccions.
 - 🧰 **Centre**: els calaixos amb els blocs.
 - 🧩 **Dreta**: l'espai de treball on construeixes el programa.
+- 🎮 **A baix a la dreta**: la consola on proves el joc.
 
 El bloc ``||loops(noclick):en iniciar||`` ja hi és: tot el que hi posis passa **quan comença el joc**.
 
@@ -267,8 +268,7 @@ La pantalla fa **160** de ample i **120** d'alt. Per això triem números dins d
 hint~
 
 ```blockconfig.local
-let petxina = sprites.create(img`
-`, SpriteKind.Player)
+let petxina: Sprite = null
 petxina.setPosition(0, 0)
 ```
 
@@ -361,11 +361,13 @@ Guanyes **molts** punts de cop, perquè la petxina no es mou! Ho arreglem al pas
 
 ## Pas 12 · La petxina salta a un altre lloc
 
-- 🎲 Torna a fer el mateix que al **Pas 8**, però ara **dins** del contenidor de la superposició: ``||sprites:posa [petxina] a la posició x [ ] y [ ]||`` amb dos ``||math:escull a l'atzar||``.
+- 🎲 Arrossega ``||sprites:posa [petxina] a la posició x [ ] y [ ]||`` **dins** del contenidor de la superposició, sota de la puntuació.
+- 🔢 Posa-hi dos ``||math:escull a l'atzar||``, igual que al **Pas 8**.
+
+⚠️ **No** afegeixis cap bloc de crear sprite aquí: només movem la petxina que ja existeix.
 
 ```blockconfig.local
-let petxina = sprites.create(img`
-`, SpriteKind.Player)
+let petxina: Sprite = null
 petxina.setPosition(0, 0)
 ```
 
