@@ -1,0 +1,19 @@
+{
+    "name": "programacio-01-videojocs",
+    "version": "0.1.0",
+    "description": "WooW Noves Tecnologies · Programació, bloc 1: videojocs (8-12 anys)",
+    "license": "CC-BY-NC-ND-4.0",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "sessio-01.md"
+    ],
+    "testDependencies": {},
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
