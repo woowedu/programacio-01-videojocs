@@ -91,7 +91,7 @@ MakeCode desa en memòria cau els tutorials de GitHub. Després d'un canvi, crea
 
 ## 📄 Llicència
 
-© WooW Noves Tecnologies · [woow.edu.es](https://woow.edu.es) · [info@woow.cat](mailto:info@woow.cat)
+© WooW Noves Tecnologies · [woow.edu.es](https://woow.edu.es) · [info@woow.edu.es](mailto:info@woow.edu.es)
 
 Materials publicats amb llicència [CC BY-NC-ND 4.0](LICENSE): es poden compartir citant WooW, **sense ús comercial** i **sense modificacions**.
 
