@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tutorials:
+    name: Validar tutorials
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node scripts/validar-tutorials.mjs
+
+  solucions:
+    name: Compilar solucions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instal·lar l'eina de MakeCode (mkc)
+        run: npm install -g makecode@1
+      - name: Desar l'editor a la memòria cau
+        uses: actions/cache@v4
+        with:
+          path: ~/.pxt/mkc-cache
+          key: mkc-${{ runner.os }}-${{ hashFiles('**/pxt.json') }}
+          restore-keys: mkc-${{ runner.os }}-
+      - name: Compilar el projecte i totes les solucions
+        run: mkc build --java-script --mono-repo
+
+  markdown:
+    name: Revisar Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npx --yes markdownlint-cli2@0.24.2 "README.md" "CHANGELOG.md"
