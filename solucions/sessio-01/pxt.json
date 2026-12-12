@@ -1,0 +1,16 @@
+{
+    "name": "programacio-01-videojocs-sessio-01",
+    "version": "0.1.0",
+    "description": "Solució de referència · Sessió 1 · El cranc de la platja",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "testDependencies": {},
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
