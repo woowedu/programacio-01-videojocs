@@ -35,7 +35,7 @@ jobs:
       - name: Instal·lar l'eina de MakeCode (mkc)
         run: npm install -g makecode@1
       - name: Desar l'editor a la memòria cau
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.pxt/mkc-cache
           key: mkc-${{ runner.os }}-${{ hashFiles('**/pxt.json') }}
