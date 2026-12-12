@@ -1,0 +1,11 @@
+{
+  // Els tutorials (sessio-NN.md) fan servir la sintaxi pròpia de MakeCode
+  // i no passen per aquest linter: els valida scripts/validar-tutorials.mjs.
+  "config": {
+    "default": true,
+    "MD013": false, // línies llargues: taules i insígnies
+    "MD060": false, // estil de columnes de taula: no cal alinear-les
+    "MD024": { "siblings_only": true }
+  },
+  "ignores": ["sessio-*.md", "node_modules", "pxt_modules", "built"]
+}
